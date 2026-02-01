@@ -1,0 +1,11 @@
+Contents of requirements.txt:
+
+streamlit
+tensorflow
+opencv-python
+matplotlib
+numpy
+pandas
+Pillow
+keras
+pdfkit
